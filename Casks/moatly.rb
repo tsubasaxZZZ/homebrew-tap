@@ -4,21 +4,21 @@ cask "moatly" do
 
   on_macos do
     on_arm do
-      sha256 "cb9d605bffa1524b08531bc66dd295b6ac876300428238a33e0a3f3aac683193"
+      sha256 "d4ac21de0896cb1a5b28ab10b5af867dd6e77c78ff3225630d5d6cfd5c23f2c0"
       url "https://github.com/tsubasaxZZZ/moatly/releases/download/v#{version}/moatly_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8798f5815fdfe3c93665d4baccc8950a46a5f5048e2290914bf1c09fe748edf1"
+      sha256 "afb89210343999ef92a351f6cafe59cbdd1eeba4cc501f32de068c238704ec8d"
       url "https://github.com/tsubasaxZZZ/moatly/releases/download/v#{version}/moatly_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "3d2388a3215d99b7ad3c5b8ff023e13ae2f32cb40fcd6845f479d19f624736c5"
+      sha256 "4d5ff8e5e388124108ac11f7741737f0caef880b04ebbd8a61f1ddda51e8c815"
       url "https://github.com/tsubasaxZZZ/moatly/releases/download/v#{version}/moatly_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "44ed4844a9932e2d0dfa8b9bde15df89de02a1791c00ab2a81c1fa31a237898f"
+      sha256 "91be84cb33987711a2b15b417ab6e65221ac87910178b487713acd65cac9cdb1"
       url "https://github.com/tsubasaxZZZ/moatly/releases/download/v#{version}/moatly_linux_amd64.tar.gz"
     end
   end
